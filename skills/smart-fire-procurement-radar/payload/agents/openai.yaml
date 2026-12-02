@@ -1,0 +1,21 @@
+version: "3.1.1"
+interface:
+  display_name: 保标·消防智能化招采天眼
+  display_name_en: Smart Fire Procurement Radar
+  short_description: 检索智慧消防与消防物联网招采，区分设备、平台集成、工程改造和运维服务。
+  icon_small: ./assets/icon.png
+  icon_large: ./assets/icon.svg
+  default_prompt: 使用 $smart-fire-procurement-radar 查询消防智能化招采线索，默认全国近30天第1页10条；分析默认近6个月最多5页并披露样本范围。
+display_name: 保标·消防智能化招采天眼
+display_name_en: Smart Fire Procurement Radar
+short_description: 检索智慧消防与消防物联网招采，区分设备、平台集成、工程改造和运维服务。
+description: 检索消防智能化、智慧消防及消防物联网采购意向与招标公告；默认全国近30天第1页10条，分析近6个月最多5页，不默认全量翻页、逐条详情或附件。
+default_prompt: 使用 $smart-fire-procurement-radar 查询消防智能化招采线索，默认全国近30天第1页10条；分析默认近6个月最多5页并披露样本范围。
+examples_zh:
+  - 查全国近30天消防智能化和智慧消防招标，默认只看第1页，按设备、平台集成、工程和运维分类并附原文链接。
+  - 查江苏近30天消防物联网、火灾自动报警及应急照明智能化项目，区分独立采购与综合工程包内含。
+  - 分析广东近6个月消防智能化招采样本，说明实际页数、条数和限制，比较公告阶段、采购范围及金额口径。
+examples_en:
+  - Find nationwide smart fire-protection and intelligent fire-system tenders from the past 30 days, starting with page one and classifying equipment, platforms, engineering, and operations with source links.
+  - Search Jiangsu for fire IoT, automatic fire-alarm, and intelligent emergency-lighting projects; distinguish standalone procurements from bundled works.
+  - Analyze a sample of Guangdong smart fire-protection tenders from the past six months, disclose pages, records, and limits, and compare notice stage, scope, and amount basis.
